@@ -1,0 +1,78 @@
+{
+ "data": [
+  {
+   "id": "art_178oa87k22o9k5",
+   "type": "news",
+   "slug": "grand-theft-auto-vi-original-score-by-justice-out-now",
+   "title": "Grand Theft Auto VI: Original Score by Justice Out Now",
+   "summary": "The Grand Theft Auto VI original score by Justice is out now, Rockstar Games announced on 11 December 2026.",
+   "body": null,
+   "official": true,
+   "game_version": null,
+   "published_at": "2026-12-11T20:00:00Z",
+   "updated_at": "2026-12-23T04:29:45Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "art_759127o57o8148",
+   "type": "news",
+   "slug": "shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockstar-store",
+   "title": "Shop New Additions to the Grand Theft Auto VI Collection at the Rockstar Store",
+   "summary": "New additions to the Grand Theft Auto VI Collection are available at the Rockstar Store, Rockstar Games announced on 3 December 2026.",
+   "body": null,
+   "official": true,
+   "game_version": null,
+   "published_at": "2026-12-03T20:00:00Z",
+   "updated_at": "2026-12-23T04:29:45Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "art_178ok8411a55o5",
+   "type": "news",
+   "slug": "grand-theft-auto-vi-the-album-deluxe-edition",
+   "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+   "summary": "Grand Theft Auto VI: The Album (Deluxe Edition) was announced by Rockstar Games on 23 November 2026.",
+   "body": null,
+   "official": true,
+   "game_version": null,
+   "published_at": "2026-11-23T19:00:00Z",
+   "updated_at": "2026-12-23T04:30:05Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 3,
+  "limit": 5,
+  "next_cursor": null
+ }
+}

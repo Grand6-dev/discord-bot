@@ -1,0 +1,147 @@
+{
+ "data": [
+  {
+   "id": "place_24_7_millport",
+   "kind": "place",
+   "category": "gas_station",
+   "slug": "24-7-millport",
+   "name": "24/7",
+   "summary": null,
+   "attrs": {
+    "address": "US-628, Millport"
+   },
+   "position": {
+    "x": -1431.9,
+    "y": 6359.54,
+    "z": null,
+    "precision": "exact"
+   },
+   "region": {
+    "id": "reg_millport",
+    "slug": "millport",
+    "name": "Millport"
+   },
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:30:53Z",
+   "updated_at": "2026-12-23T02:30:53Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "id": "place_247_gas_station",
+   "kind": "place",
+   "category": "gas_station",
+   "slug": "247-gas-station",
+   "name": "247 Gas Station",
+   "summary": null,
+   "attrs": {
+    "address": "Vice-Dale County"
+   },
+   "position": {
+    "x": -4485.63,
+    "y": 242.46,
+    "z": null,
+    "precision": "exact"
+   },
+   "region": {
+    "id": "reg_vice_dale_county",
+    "slug": "vice-dale-county",
+    "name": "Vice-Dale County"
+   },
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:30:53Z",
+   "updated_at": "2026-12-23T02:30:53Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "id": "place_247_gas_station_kelly_county",
+   "kind": "place",
+   "category": "gas_station",
+   "slug": "247-gas-station-kelly-county",
+   "name": "247 Gas Station",
+   "summary": null,
+   "attrs": {
+    "address": "SR-32 & CR 62, Kelly County"
+   },
+   "position": {
+    "x": -3357.89,
+    "y": 2797.66,
+    "z": null,
+    "precision": "exact"
+   },
+   "region": {
+    "id": "reg_kelly_county",
+    "slug": "kelly-county",
+    "name": "Kelly County"
+   },
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:30:53Z",
+   "updated_at": "2026-12-23T02:30:53Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en"
+   ]
+  },
+  {
+   "id": "place_alpha_convenience_store",
+   "kind": "place",
+   "category": "gas_station",
+   "slug": "alpha-convenience-store",
+   "name": "Alpha Convenience Store",
+   "summary": null,
+   "attrs": {
+    "address": "Historic Route 628, Kelly County",
+    "based_on": "9826 FL-121, Macclenny, FL 32063, USA",
+    "interior": true
+   },
+   "position": {
+    "x": -5281.14,
+    "y": 3587.51,
+    "z": null,
+    "precision": "exact"
+   },
+   "region": {
+    "id": "reg_kelly_county",
+    "slug": "kelly-county",
+    "name": "Kelly County"
+   },
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:30:53Z",
+   "updated_at": "2026-12-23T08:30:53Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 4,
+  "limit": 5,
+  "next_cursor": null
+ }
+}

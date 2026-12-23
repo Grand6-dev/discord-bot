@@ -1,0 +1,102 @@
+{
+ "data": [
+  {
+   "id": "veh_32_vapid_hustler",
+   "kind": "vehicle",
+   "category": "coupe",
+   "slug": "32-vapid-hustler",
+   "name": "'32 Vapid Hustler",
+   "summary": null,
+   "attrs": {
+    "manufacturer": "Vapid",
+    "model_year": 1932
+   },
+   "position": null,
+   "region": null,
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:48:12Z",
+   "updated_at": "2026-12-23T02:48:12Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "veh_85_dinka_blista",
+   "kind": "vehicle",
+   "category": "coupe",
+   "slug": "85-dinka-blista",
+   "name": "'85 Dinka Blista",
+   "summary": null,
+   "attrs": {
+    "manufacturer": "Dinka",
+    "model_year": 1985
+   },
+   "position": null,
+   "region": null,
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:48:12Z",
+   "updated_at": "2026-12-23T02:48:12Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "veh_90_annis_elegy",
+   "kind": "vehicle",
+   "category": "coupe",
+   "slug": "90-annis-elegy",
+   "name": "'90 Annis Elegy",
+   "summary": null,
+   "attrs": {
+    "manufacturer": "Annis",
+    "model_year": 1990
+   },
+   "position": null,
+   "region": null,
+   "status": "reported",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:48:12Z",
+   "updated_at": "2026-12-23T02:48:12Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 3,
+  "limit": 5,
+  "next_cursor": null
+ }
+}

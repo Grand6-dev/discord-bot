@@ -1,0 +1,14 @@
+{
+  "name": "grand6-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for GTA 6: safe codes, vehicles, weapons, nearest places, cheats and news.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.9" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/bot.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "dependencies": { "discord.js": "^14.28.1" }
+}

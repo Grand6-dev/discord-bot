@@ -1,0 +1,60 @@
+{
+ "data": [
+  {
+   "type": "entity",
+   "id": "place_coin_laundry",
+   "kind": "place",
+   "category": null,
+   "slug": "coin-laundry",
+   "name": "Coin Laundry",
+   "summary": null,
+   "position": {
+    "x": -1162.03,
+    "y": 1181.33,
+    "z": null,
+    "precision": "exact"
+   },
+   "spoiler": false,
+   "lang": "en"
+  },
+  {
+   "type": "entity",
+   "id": "place_dollar_laundry",
+   "kind": "place",
+   "category": null,
+   "slug": "dollar-laundry",
+   "name": "Dollar Laundry",
+   "summary": null,
+   "position": {
+    "x": -2546.02,
+    "y": -3638.6,
+    "z": null,
+    "precision": "exact"
+   },
+   "spoiler": false,
+   "lang": "en"
+  },
+  {
+   "type": "entity",
+   "id": "place_betsys_laundry_service",
+   "kind": "place",
+   "category": null,
+   "slug": "betsys-laundry-service",
+   "name": "Betsy's Laundry Service",
+   "summary": null,
+   "position": {
+    "x": -1260.55,
+    "y": -747.14,
+    "z": null,
+    "precision": "exact"
+   },
+   "spoiler": false,
+   "lang": "en"
+  }
+ ],
+ "meta": {
+  "total": 3,
+  "limit": 5,
+  "next_cursor": null
+ }
+}

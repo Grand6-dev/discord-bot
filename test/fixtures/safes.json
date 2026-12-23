@@ -1,0 +1,229 @@
+{
+ "data": [
+  {
+   "id": "safe_74_vamos_garage",
+   "kind": "safe",
+   "category": "door",
+   "slug": "74-vamos-garage",
+   "name": "'74 Vamos garage",
+   "summary": null,
+   "attrs": {
+    "chapter": 2,
+    "code": "2727",
+    "code_type": "fixed",
+    "hint": "The number is written all over the house next to the garage. You can also type it right away.",
+    "mission": "Steal Vehicles for Moses (Chapter 2)",
+    "where": "A locked garage on a property in Grayson. The car Moses wants is inside."
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "safe_247_store_safe_ocean_beach",
+   "kind": "safe",
+   "category": "safe",
+   "slug": "247-store-safe-ocean-beach",
+   "name": "247 store safe (Ocean Beach)",
+   "summary": null,
+   "attrs": {
+    "code": "1739",
+    "code_type": "fixed",
+    "hint": "Check the notes in the storage room, or make the owner tell you. If the number in your game is different, use yours.",
+    "where": "The storage room at the back of the 247 store in Ocean Beach. Take the door with the No Smoking sign and follow the corridor."
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "safe_abandoned_laundry_belville",
+   "kind": "safe",
+   "category": "safe",
+   "slug": "abandoned-laundry-belville",
+   "name": "Abandoned laundry, Belville",
+   "summary": null,
+   "attrs": {
+    "code": "62412",
+    "code_type": "fixed",
+    "hint": "Pick up the collectible card on the shelf in the back room. The five digits are written under it.",
+    "where": "The abandoned laundry in the north-west of Belville, near the bar The Thirsty Wolf. The safe is built into the wall."
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "safe_belpoint_shipwreck",
+   "kind": "safe",
+   "category": "safe",
+   "slug": "belpoint-shipwreck",
+   "name": "Belpoint shipwreck",
+   "summary": null,
+   "attrs": {
+    "alt_codes": [
+     "4242"
+    ],
+    "code": "731997",
+    "code_type": "fixed",
+    "hint": "Look around and behind the green painting next to the safe. The digits are written there. Take a flashlight.",
+    "steps": [
+     "Reach the island by boat and enter the yacht from the stern.",
+     "Climb to the small room in the middle.",
+     "Read the six digits at the painting.",
+     "Type them at the safe on your right."
+    ],
+    "where": "The wrecked yacht on the shore of Belpoint Island, west of Capri. The safe is in a small room in the middle part of the wreck."
+   },
+   "position": null,
+   "region": null,
+   "status": "disputed",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "safe_brooks_boatworks",
+   "kind": "safe",
+   "category": "safe",
+   "slug": "brooks-boatworks",
+   "name": "Brooks Boatworks",
+   "summary": null,
+   "attrs": {
+    "chapter": 2,
+    "code": "6823",
+    "code_type": "fixed",
+    "hint": "Go upstairs in the smaller building across the yard. The wall map there shows this code and two more, for Kingpin Bowling and La Cascara Motel.",
+    "steps": [
+     "Slip in away from the main gate, which is guarded.",
+     "Read the wall map in the small building to put the codes in your Notes.",
+     "Cross to the warehouse and climb to the pool table room.",
+     "Type the code at the black safe."
+    ],
+    "where": "The boatyard on Draper Bay in the north of Port Gellhorn. The safe stands upstairs in the main warehouse, past the pool table."
+   },
+   "position": null,
+   "region": {
+    "id": "reg_port_gellhorn",
+    "slug": "port-gellhorn",
+    "name": "Port Gellhorn"
+   },
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "safe_casa_guardia",
+   "kind": "safe",
+   "category": "safe",
+   "slug": "casa-guardia",
+   "name": "Casa Guardia",
+   "summary": null,
+   "attrs": {
+    "code": "1965",
+    "code_type": "fixed",
+    "hint": "The number is not in the house. Read it on the wall map in the office of the Saber Shipping Facility.",
+    "where": "The gated Guardia house in the north-east corner of Little Cuba. A ladder in the empty lot next door takes you to the roof, and a second one leads down to the safe."
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T02:31:23Z",
+   "updated_at": "2026-12-23T03:35:59Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 6,
+  "limit": 100,
+  "next_cursor": null
+ }
+}

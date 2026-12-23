@@ -1,0 +1,157 @@
+{
+ "data": [
+  {
+   "id": "cheat_250_000",
+   "kind": "cheat",
+   "category": "money",
+   "slug": "250-000",
+   "name": "$250,000",
+   "summary": null,
+   "attrs": {
+    "checked": "2026-12-23",
+    "disables_trophies": true,
+    "effect": "Adds $250,000 to your money",
+    "playstation": "Hold L1 + R1: ↑ → ↓ ← ↑ ← ↓ →",
+    "unlock": "Finish the main story",
+    "works": "working",
+    "works_on": "1.003.001",
+    "xbox": "Hold LB + RB: ↑ → ↓ ← ↑ ← ↓ →"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:02:03Z",
+   "updated_at": "2026-12-23T03:02:03Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "cheat_65_vapid_dominator",
+   "kind": "cheat",
+   "category": "vehicle",
+   "slug": "65-vapid-dominator",
+   "name": "'65 Vapid Dominator",
+   "summary": null,
+   "attrs": {
+    "checked": "2026-12-23",
+    "disables_trophies": true,
+    "effect": "Puts this vehicle next to you",
+    "playstation": "Hold L1 + R1: ← ↑ → ↓ ← → ← →",
+    "unlock": "All fitness challenges",
+    "works": "working",
+    "works_on": "1.003.001",
+    "xbox": "Hold LB + RB: ← ↑ → ↓ ← → ← →"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:02:03Z",
+   "updated_at": "2026-12-23T03:02:03Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "cheat_airboat_09",
+   "kind": "cheat",
+   "category": "vehicle",
+   "slug": "airboat-09",
+   "name": "Airboat 09",
+   "summary": null,
+   "attrs": {
+    "checked": "2026-12-23",
+    "disables_trophies": true,
+    "effect": "Puts this vehicle next to you",
+    "playstation": "Hold L1 + R1: ← ↑ → ↓ ← ↓ ↑ →",
+    "unlock": "5 survival challenges",
+    "works": "working",
+    "works_on": "1.003.001",
+    "xbox": "Hold LB + RB: ← ↑ → ↓ ← ↓ ↑ →"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:02:03Z",
+   "updated_at": "2026-12-23T03:02:03Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  },
+  {
+   "id": "cheat_all_explosive_weapons",
+   "kind": "cheat",
+   "category": "weapons",
+   "slug": "all-explosive-weapons",
+   "name": "All Explosive Weapons",
+   "summary": null,
+   "attrs": {
+    "checked": "2026-12-23",
+    "disables_trophies": true,
+    "effect": "You get all explosive weapons with full ammo",
+    "playstation": "Hold L1 + R1: → ↑ ← ↑ → ↑ ← ↑ ←",
+    "unlock": "Throw 100 grenades",
+    "works": "working",
+    "works_on": "1.003.001",
+    "xbox": "Hold LB + RB: → ↑ ← ↑ → ↑ ← ↑ ←"
+   },
+   "position": null,
+   "region": null,
+   "status": "verified",
+   "game_version": null,
+   "spoiler": false,
+   "spoiler_hidden": false,
+   "created_at": "2026-12-23T03:02:03Z",
+   "updated_at": "2026-12-23T03:02:03Z",
+   "lang": "en",
+   "translated": [],
+   "translated_at": null,
+   "languages": [
+    "en",
+    "es",
+    "pt",
+    "de",
+    "fr",
+    "ru"
+   ]
+  }
+ ],
+ "meta": {
+  "total": 4,
+  "limit": 50,
+  "next_cursor": null
+ }
+}
