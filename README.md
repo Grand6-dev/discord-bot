@@ -42,7 +42,7 @@ docker build -t gta6-bot . && docker run -d --env-file .env gta6-bot
 
 ## Limits
 
-The bot loads each list once and keeps it, so typing in a command costs no requests. Without a key it has 60 requests an hour. Put [a free key](https://developers.grand6.dev/account/keys) into `GRAND6_KEY` for a server with many members.
+The bot loads each list once and keeps it, so typing in a command costs no requests. Without a key it has 30 requests an hour. Put [a free key](https://developers.grand6.dev/account/keys) into `GRAND6_KEY` for a server with many members.
 
 Only need one command to copy into your own bot? See [examples/discord-command](https://github.com/Grand6-dev/examples/tree/main/discord-command).
 
